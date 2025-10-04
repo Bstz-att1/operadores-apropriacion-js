@@ -1,15 +1,22 @@
-Operacion  = 0; // Asignacion
+// Definir las variables
+let valor1, valor2, valor3, valor4, valor5, valor6
 
-Operacion += (20 + 10); // Suma
+valor1 = parseInt(20)
+valor2 = parseInt(10)
+valor3= parseInt(5)
+valor4 = parseInt(3)
+valor5 = parseInt(2)
+valor6 = parseInt(4);
 
-Operacion /= 5; // Division
+// Realizar la operacion (20 + 10) / 5 + 3 * 2 - 4 * (20 + 10) / 5 + 3 * 2 - 4 * (20 + 10) / 5 + 3 * 2 - 4
+let resultado_suma = 
+(valor1 + valor2) / valor3 + 
+valor4 * valor5 - 
+valor6 * (valor1 + valor2) / valor3 + 
+valor4 * valor5 - 
+valor6 * (valor1 + valor2) / valor3 + 
+valor4 * valor5 - 
+valor6;
 
-Operacion2 = 3*2; // Multiplicacion y asignacion
-
-Operacion3 = 4; // Asignacion
-
-Resultado = Operacion + Operacion2 - Operacion3; // Resta y suma
-
-Resultadofinal = Resultado * 3; // Multiplicacion y asignacion
-
-alert("El resultado final de la ecuacion es: " + Resultadofinal); // Muestra el resultado final en una alerta
+// Mostrar el resultado en consola
+console.log(`El resultado de la ecuacion es: ${resultado_suma}`)
